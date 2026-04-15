@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Knight Adventure</title>
+
+<!-- Подключение CSS -->
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<header class="header">
+    <h1>Knight Adventure</h1>
+    <p>2D-платформер о молодом рыцаре</p>
+</header>
+
+<section class="hero">
+    <!-- ВСТАВЬ ССЫЛКУ -->
+    <img src="https://i.postimg.cc/Dy49MHB0/uj-DCe.jpg" alt="Герой">
+
+    <div class="hero-text">
+        <h2>Путешествие начинается</h2>
+        <p>Меч и магический пистолет — твои главные союзники.</p>
+        <button id="playBtn">Смотреть трейлер</button>
+    </div>
+</section>
+
+<section class="about">
+    <h2>Об игре</h2>
+    <p>
+        Молодой рыцарь получает магический пистолет от древнего хранителя.
+        Пройди 4 мира и победи Тёмного Лорда.
+    </p>
+</section>
+
+<section class="worlds">
+    <h2>Миры</h2>
+    <div class="world-list">
+
+        <div class="world">
+            <img src="https://i.postimg.cc/Vs2GPHFR/Odinokij-putesestvennik-v-lesu.png">
+            <p>Лес</p>
+        </div>
+
+        <div class="world">
+            <img src="https://i.postimg.cc/j2BzVm0w/Beskrajnaa-pustyna-v-zolotom-svete.png">
+            <p>Пустыня</p>
+        </div>
+
+        <div class="world">
+            <img src="https://i.postimg.cc/GpnqTBfj/Odin-protiv-ordy-podzemel'e.png">
+            <p>Подземелье</p>
+        </div>
+
+        <div class="world">
+            <img src="https://i.postimg.cc/ZK5GJXfz/Goticeskij-zamok-v-buru-(1).png">
+            <p>замок тьмы</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="gallery">
+    <h2>Галерея (по ссылке)</h2>
+
+    <input type="text" id="imgUrl" placeholder="Вставь ссылку">
+    <button onclick="addImage()">Добавить</button>
+
+    <div class="gallery-grid" id="gallery"></div>
+</section>
+
+<footer class="footer">
+    <p>© 2026 Knight Adventure</p>
+</footer>
+
+<!-- Подключение JS -->
+<script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,91 @@
+/* Общие стили */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0f172a;
+    color: white;
+}
+
+/* Шапка */
+.header {
+    text-align: center;
+    padding: 20px;
+    background: #020617;
+}
+
+/* Hero блок */
+.hero {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.hero img {
+    max-width: 300px;
+    width: 100%;
+    border-radius: 12px;
+}
+
+.hero-text {
+    max-width: 400px;
+    margin: 20px;
+}
+
+/* Кнопки */
+button {
+    padding: 10px 20px;
+    background: #3b82f6;
+    border: none;
+    color: white;
+    cursor: pointer;
+    border-radius: 6px;
+}
+
+/* Секции */
+.about, .worlds, .gallery {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+/* Миры */
+.world-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.world img {
+    width: 150px;
+    border-radius: 10px;
+  height: 200px;
+}
+
+/* Галерея */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.gallery-grid img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* Футер */
+.footer {
+    text-align: center;
+    padding: 20px;
+    background: #020617;
+}
+
+/* Адаптив */
+@media (max-width: 600px) {
+    .hero {
+        flex-direction: column;
+    }
+}
